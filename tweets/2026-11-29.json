@@ -1,6 +1,839 @@
 [
   {
     "user": {
+      "screenName": "MistralAI",
+      "name": "Mistral AI",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1996905418065375232/mzwynOLB_normal.jpg",
+      "description": "Frontier AI in your hands.",
+      "followersCount": 234737,
+      "friendsCount": 0,
+      "location": "Paris, France"
+    },
+    "images": [],
+    "videos": [
+      "https://video.twimg.com/amplify_video/2126236926554324992/vid/avc1/1280x720/iLC5fPuD5TAJeQng.mp4?tag=29"
+    ],
+    "tweetUrl": "https://x.com/MistralAI/status/2126964391413252367",
+    "fullText": "nobody:\nyour agent in prod at 3am: crashes silently.\n\nManaged Agents are built for that part.\n\nIn this video, @megaconfidence shows you:\n1. What an agent is made of\n2. How to build one with the Agents SDK\n3. A Mistral Large 4 agent vs a critical security flaw\n\nhttps://t.co/PolYdtyZKf\n\nNow in public preview.",
+    "createdAt": "Sun Nov 29 09:00:02 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497225,
+      "friendsCount": 3378,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYRYj-cXEAAsgQw.jpg",
+      "https://pbs.twimg.com/media/HYRYj-kWcAAppr5.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2126922302751482197",
+    "fullText": "Feature Engineering for Modern Machine Learning with Scikit-Learn — Advanced Data Science &amp; Practical Applications (Book 2 in Advanced Data Analysis Series): https://t.co/Uf8cbcEvsi\n+\nBook 1 — Data Engineering Foundations: https://t.co/HY6kbyW5RT https://t.co/KnPw5zblrd",
+    "createdAt": "Sun Nov 29 06:12:47 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497225,
+      "friendsCount": 3378,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYRYZ7SXIAA5fO2.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2126922129904140572",
+    "fullText": "Prompting Scikit-Learn for Machine Learning — Build Classification, Regression, Clustering, Feature Engineering, and Production ML Pipelines Faster with Scikit-Learn and AI Prompt Engineering: https://t.co/BFV0gk8soJ https://t.co/I7A74BxkI6",
+    "createdAt": "Sun Nov 29 06:12:06 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497225,
+      "friendsCount": 3378,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYRYV48XUAAICN6.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2126922059653538255",
+    "fullText": "Master Machine Learning with scikit-learn: A Practical Guide to Building Better Models with Python\n\nGet it at https://t.co/KKYkIM3X9F https://t.co/GnHC5lqlJE",
+    "createdAt": "Sun Nov 29 06:11:49 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497225,
+      "friendsCount": 3378,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYRYRNPXoAE9wjs.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2126921979714208207",
+    "fullText": "💥Scikit-learn Cookbook — 80+ recipes for Machine Learning in Python with scikit-learn [3rd Edition]: https://t.co/Z32D8jOzxC\n\n𝓒𝓸𝓷𝓽𝓮𝓷𝓽𝓼:\n🔹Common Conventions & API Elements of Scikit-Learn\n🔹Pre-Model Workflow and Data Preprocessing\n🔹Dimensionality Reduction Techniques\n🔹Build Models with Distance Metrics & Nearest Neighbors\n🔹Linear Models and Regularization\n🔹Advanced Logistic Regression and Extensions\n🔹Support Vector Machines and Kernel Methods\n🔹Tree-Based Algorithms and Ensemble Methods\n🔹Text Processing and Multiclass Classification\n🔹Clustering Techniques\n🔹Novelty and Outlier Detection\n🔹Cross-Validation and Model Evaluation Techniques\n🔹Deploying Scikit-Learn Models in Production\n\nMy Review (on Amazon):\nI love this book, not only for its amazing content, but also for its brilliant adherence to its \"Cookbook\" label. The table of contents looks repetitive, but that's the magic of it. Find the algorithm, method, or application that you want \"to cook up,\" and the presentation follows a uniform format from chapter to chapter. This is an extraordinarily practical, useful, and reader-friendly style, perfect for the target audience: anyone who needs to use (or is discovering how to use) specific Scikit-learn tools for their Python-based machine learning tasks. Consequently, this is great not only for individual use but also for training workshops and other educational settings. Python code in a cookbook context has never looked so good. IMHO.",
+    "createdAt": "Sun Nov 29 06:11:30 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497225,
+      "friendsCount": 3378,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYRYMMEWMAAtl6J.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2126921893483601993",
+    "fullText": "Hands-On AI Development with Python — Build and Deploy Real-World AI, Machine Learning, Deep Learning, and NLP Applications: https://t.co/ZA4hEZ97TS\n🔷🔷🔷\nWhat you will learn:\n🔷Set up Python for hands-on AI and machine learning projects\n🔷Use core syntax, data types, control flow, functions, and libraries for AI work\n🔷Clean, transform, analyze, and visualize data with NumPy, pandas, Matplotlib, and Seaborn\n🔷Apply EDA to find patterns, missing values, relationships, and features\n🔷Build prediction and classification models using scikit-learn workflows\n🔷Understand neural network basics and practical deep learning concepts\n🔷Create an NLP sentiment analysis model from text data\n🔷Deploy a trained AI model as a web service",
+    "createdAt": "Sun Nov 29 06:11:10 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497225,
+      "friendsCount": 3378,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYRYFyOWgAABAr8.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2126921783102103586",
+    "fullText": "\"Python Feature Engineering Workbook: Hands-On Exercises for Data Cleaning, Encoding, Scaling, Feature Selection, Leakage Prevention, and scikit-learn Pipelines\"\n\nAvailable at https://t.co/pm2PaKd5Bu https://t.co/FxTTrYF8yj",
+    "createdAt": "Sun Nov 29 06:10:44 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497225,
+      "friendsCount": 3378,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYRYCFSXcAA1-s0.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2126921719487119629",
+    "fullText": "Predictive Analytics with Python — Build Production-Ready Predictive Models with Polars, Pandera, Scikit-Learn, XGBoost, MLflow, FastAPI, Docker, and Python: https://t.co/nvy4axaxU0 https://t.co/u5OgBgVEzD",
+    "createdAt": "Sun Nov 29 06:10:28 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497225,
+      "friendsCount": 3378,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYRX5GzXwAA6OMN.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2126921565610606933",
+    "fullText": "🏆The Kaggle Book — Master Data Analysis and Data Science Competitions with Machine Learning, GenAI, and LLMs [2nd Ed.]: https://t.co/hrVstwy4zH \n\nTable of Contents:\n🔶Introducing Data Science Competition\n🔷Organizing Data with Datasets\n🔶Work & Learn with Kaggle Notebooks\n🔷Kaggle Models\n🔶Leveraging Discussion Forums\n🔷Detailing Competition Tasks & Metrics\n🔶Designing Good Validation Schemes\n🔷Modeling for Tabular Competitions\n🔶Hyperparameter Optimization\n🔷Ensembling & Stacking Solutions\n🔶Modeling Image Classification & Segmentation\n\nMy Review (on Amazon):\nThis 700-page masterpiece of writing covers everything you need—start to finish—to be a competitive coder, specifically for Kaggle data science competitions. The book covers the mechanics of the competitions (platform, resources, rankings, leaderboards), then the infrastructure (notebooks, GitHub, data sets, frameworks, discussion forums), and then nearly 500 pages devoted to \"Elevating Your Game\" (in-depth coverage of modeling techniques, evaluation metrics, validation strategies, hyperparameter optimization, ensembles, stacking, and various categories of competitions: tabular data, computer vision, NLP, Gen AI, simulations). The book concludes with a valuable section on building your Kaggle portfolio for career advancement and new opportunities. This is an outstanding data science / AI / Machine Learning training resource for anyone, even if you are not into the competitions, though especially if you are a dedicated Kaggler.",
+    "createdAt": "Sun Nov 29 06:09:52 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497225,
+      "friendsCount": 3378,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYRXplkXoAAC7WZ.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2126921299805270337",
+    "fullText": "Probability and Statistics Essentials for Data Science and Machine Learning, with 200+ examples and pictures: https://t.co/wCLkEftYXb https://t.co/4nqrIpDU7g",
+    "createdAt": "Sun Nov 29 06:08:48 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497225,
+      "friendsCount": 3378,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYRW8HHXcAAbHAv.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2126920699939836009",
+    "fullText": "The Hundred-Page Deep Reinforcement Learning Book — hands-on with PyTorch (in The Hundred-Page Books series): https://t.co/7MQYCuSTUX by @burkov https://t.co/ktQMOiJFw0",
+    "createdAt": "Sun Nov 29 06:06:25 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497225,
+      "friendsCount": 3378,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYRWh6SWMAA26Lu.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2126920068743520352",
+    "fullText": "Artificial Intelligence in Practice For Trainers — Practical Guide to Using AI for Training Design, Learner Engagement, Assessment, Feedback, and Professional Development: https://t.co/EBpRE1vDkc https://t.co/O8ZQ11dS7l",
+    "createdAt": "Sun Nov 29 06:03:55 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497225,
+      "friendsCount": 3378,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYRWGUwX0AA1reg.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2126919599677411335",
+    "fullText": "AI-Ready Data — What Leaders Must Get Right Before AI Works: https://t.co/WIUxrvS1sv https://t.co/k7ywHsRVdo",
+    "createdAt": "Sun Nov 29 06:02:03 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497225,
+      "friendsCount": 3378,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYRThnFW8AAWz7h.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2126916764768592168",
+    "fullText": "#Sedecordle Daily #1750 20/21 🔥18-day streak\n0️⃣6️⃣⬛0️⃣5️⃣\n0️⃣7️⃣⬛0️⃣8️⃣\n0️⃣9️⃣⬛1️⃣0️⃣\n1️⃣1️⃣⬛1️⃣2️⃣\n1️⃣3️⃣⬛1️⃣4️⃣\n1️⃣5️⃣⬛1️⃣6️⃣\n1️⃣7️⃣⬛1️⃣8️⃣\n1️⃣9️⃣⬛2️⃣0️⃣\nhttps://t.co/1gTLFg7Qc5 https://t.co/FbWROD3kp5",
+    "createdAt": "Sun Nov 29 05:50:47 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497225,
+      "friendsCount": 3378,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYRRoSfXMAAnfKR.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2126914679268057592",
+    "fullText": "The Art and the Craft of Software Design in the Age of AI: https://t.co/QaEIUapNCi https://t.co/cnkdMA5cYU",
+    "createdAt": "Sun Nov 29 05:42:30 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497225,
+      "friendsCount": 3378,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYRRXpzXkAAGkug.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2126914393766060127",
+    "fullText": "Ontology Pipeline — Framework for Knowledge Engineering and Building Knowledge Infrastructures: https://t.co/JUgt5Uevz0\n\nAmazon description:\n“One of the biggest shifts happening in our industry is that enterprise data management is expanding into enterprise knowledge management. AI is accelerating that transition because it depends on more than well-managed data. It depends upon context, shared meaning, trusted relationships, and the ability to organize the vast stores of unstructured knowledge that exist across every large enterprise. As AI becomes the primary interface to enterprise information, knowledge management will become the foundation that unlocks trustworthy AI at scale.”\n\n“Ontology Pipeline gives data leaders, semantic engineers, ontologists, taxonomists, knowledge managers, librarians, AI architects, and enterprise data teams a practical framework for turning messy organizational language into structured, machine-readable knowledge. Instead of treating ontology development or knowledge graph construction as a black box, this book provides a clear sequence: controlled vocabularies, metadata schemas, taxonomies, thesauri, ontologies, and knowledge graphs.”\n\n“Build semantic knowledge systems with trusted and AI-ready taxonomies, ontologies, and knowledge graphs.”\n💯🌟‼️💥🏆🚀📈💫🎉🩶⚡️💎🌐",
+    "createdAt": "Sun Nov 29 05:41:22 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497225,
+      "friendsCount": 3378,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYRRIiYWUAAr6sE.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2126914133966598291",
+    "fullText": "\"The Infinity Machine: Demis Hassabis, DeepMind, and the Quest for Superintelligence\"\n\nGet it at https://t.co/KHKrkB6KC4\n\n#1 Best Seller *and* Nominated for the Financial Times Business Book of the Year! https://t.co/4prUBCSWKT",
+    "createdAt": "Sun Nov 29 05:40:20 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497225,
+      "friendsCount": 3378,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYRQ_RbXsAA4y7b.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2126913975917109458",
+    "fullText": "“Agent-Based Evolutionary Game Dynamics: A guide to implement and analyze Agent-Based Models within the framework of Evolutionary Game Theory” — available here: https://t.co/qydotBz3QB https://t.co/S8n37MgOJa",
+    "createdAt": "Sun Nov 29 05:39:42 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497225,
+      "friendsCount": 3378,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYRQ7UmXQAAbwx-.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2126913908112052463",
+    "fullText": "Game Theory Mastery — The Definitive Guide to Master Every Decision, Anticipate Others' Moves, and Ensure Success: https://t.co/i4zCjofswn https://t.co/orTZrB3vh5",
+    "createdAt": "Sun Nov 29 05:39:26 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497225,
+      "friendsCount": 3378,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYRQ3SGXgAAoRVw.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2126913838142701931",
+    "fullText": "The Game Theory Method — Concepts, Worked Examples, and Exercises for Strategic Thinkers | Nash Equilibrium, Mixed Strategies, Sequential and Bayesian Games: https://t.co/2wla9kADkJ https://t.co/vny3T1cH6M",
+    "createdAt": "Sun Nov 29 05:39:09 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497225,
+      "friendsCount": 3378,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYRQzZoXIAAxcsm.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2126913770471477562",
+    "fullText": "Foundational classic text underpinning modern Game Theory (776 pages) &gt;&gt; “Theory of Games and Economic Behavior: 60th Anniversary Commemorative Edition” by John von Neumann and Oskar Morgenstern\n\nAvailable at https://t.co/tH8jWt5utT https://t.co/Pi3fbk33qy",
+    "createdAt": "Sun Nov 29 05:38:53 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497225,
+      "friendsCount": 3378,
+      "location": "Maryland, USA"
+    },
+    "images": [],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2126913678096126065",
+    "fullText": "Programming Game AI by Example: https://t.co/fCqyl6opeB\n\nAmazon Summary:\n“This book provides a comprehensive practical introduction to the AI techniques used by the game development industry, leading the reader through the process of designing, programming, and implementing intelligent agents for action games. Techniques covered include state- and goal-based behavior, inter-agent communication, individual and group steering behaviors, team AI, graph theory, search, path planning and optimization, triggers, scripting, scripted finite state machines, perceptual modeling, goal evaluation, goal arbitration, and fuzzy logic.”",
+    "createdAt": "Sun Nov 29 05:38:31 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497225,
+      "friendsCount": 3378,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYRQrAMXQAAXu-j.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2126913626397110612",
+    "fullText": "Game Theory and Artificial Intelligence: https://t.co/DF2exYqrdS\n\nOther books by the author Anshuman Kumar Mishra: https://t.co/A2eOmLxv3X https://t.co/BRQpJR96qk",
+    "createdAt": "Sun Nov 29 05:38:19 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497225,
+      "friendsCount": 3378,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYRQjpXWsAAnMP8.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2126913500320612552",
+    "fullText": "Game Theory Explained — Mathematical Introduction With Optimization: https://t.co/c96bowlW8f \n\nAmazon Summary: \n\nThis book emphasizes not only results in game theory, but also how to prove them.\n\nPart 1 of the book focuses on classical results in games, beginning with an introduction to probability theory by studying casino games and ending with Nash's proof of the existence of mixed strategy equilibria in general sum games. On the way, utility theory, game trees and the minimax theorem are covered with several examples.\n\nPart 2 introduces optimization theory and the Karush–Kuhn–Tucker conditions and illustrates how games can be rephrased as optimization problems, thus allowing Nash equilibria to be computed.\n\nPart 3 focuses on cooperative games.",
+    "createdAt": "Sun Nov 29 05:37:49 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497225,
+      "friendsCount": 3378,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYRQeO4WsAETtKg.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2126913407165084013",
+    "fullText": "Fascinating classic textbook on Game Theory: https://t.co/u50w2nuRRI\n\n\"A Nontechnical Intro to the Analysis of Strategy\" (3rd Ed.), covers N-person strategies, Nash Equilibria, auctions, bargaining, dominant strategies, Gamification, Behavioral Economics, Experimental Economics, etc.",
+    "createdAt": "Sun Nov 29 05:37:27 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497225,
+      "friendsCount": 3378,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYRPNDIXgAAsh2X.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2126912012961869898",
+    "fullText": "Differential geometry is a mathematical discipline that studies smooth manifolds, using techniques of vector calculus, linear algebra &amp; multilinear algebra. It was used by Einstein in his development of General Relativity: https://t.co/S3F8M1T8ZF\n\nBook: https://t.co/gfzu1ZUSHL https://t.co/XjTxjEykBd",
+    "createdAt": "Sun Nov 29 05:31:54 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497225,
+      "friendsCount": 3378,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYRPC6WXQAATQmX.jpg",
+      "https://pbs.twimg.com/media/HYRPC6RWUAAaUOz.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2126911838654996900",
+    "fullText": "Introduction to Differential Geometry of Space Curves and Surfaces: https://t.co/SUWZibIg98\n+\nGeneral Relativity, Simplified: https://t.co/3iBT8Vx7lp https://t.co/PSl52lQPxT",
+    "createdAt": "Sun Nov 29 05:31:13 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497225,
+      "friendsCount": 3378,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYRO2W8XsAA8wK_.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2126911623457874153",
+    "fullText": "Chaos Theory Made Simple — A Plain-English Beginner's Guide to Chaos Theory and Complex Systems, the Butterfly Effect, and How Connected Things Really Work: https://t.co/Iu6ChyGmIn https://t.co/iBpP8Ob358",
+    "createdAt": "Sun Nov 29 05:30:21 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497225,
+      "friendsCount": 3378,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYROyAQWMAAKpo6.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2126911548526571993",
+    "fullText": "Dynamics Beyond Predictability — Foundations and Techniques of Chaos and Nonlinear Systems: https://t.co/pYhIx0vMB6 ⬅️ get the book⚡️ https://t.co/VfQNDah4M8",
+    "createdAt": "Sun Nov 29 05:30:03 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497225,
+      "friendsCount": 3378,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYROl_xXgAAJcrJ.jpg",
+      "https://pbs.twimg.com/media/HYROl_kWQAAxDfH.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2126911341864890810",
+    "fullText": "“Complexity: The Emerging Science at the Edge of Order and Chaos”\n\nKindle: https://t.co/gEV8iAacMJ\nPaperback: https://t.co/If6sSSA9qH https://t.co/61dytVjccP",
+    "createdAt": "Sun Nov 29 05:29:14 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497225,
+      "friendsCount": 3378,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYROO8UW8AExB5f.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2126910945066717329",
+    "fullText": "Great for students (and the rest of us who need to refresh our knowledge) — 16 STUDY GUIDE books in the series, including Science (Chemistry, Biology,...), Mathematics (Algebra, Geometry,...), Computer Science (Coding), History, &amp; more.\n\nCheck them out: https://t.co/autte1RN0w https://t.co/C9FkZFfrX6",
+    "createdAt": "Sun Nov 29 05:27:40 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497225,
+      "friendsCount": 3378,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYROKSwWoAAnFG2.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2126910866339910092",
+    "fullText": "Mathematical Methods in Data Science — Bridging Theory and Applications with Python: https://t.co/GxeLg7xSjw\n——————\n#ML #MachineLearning #DataScientist #DataScience #Mathematics https://t.co/PjpyZfZTRY",
+    "createdAt": "Sun Nov 29 05:27:21 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497225,
+      "friendsCount": 3378,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYROGJIXIAArheA.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2126910794788995438",
+    "fullText": "Mathematics - An Illustrated History of Numbers through 100 Ponderables (landmark moments in this intensely rigorous discipline, seen through the eyes of the people who lived them): https://t.co/Xc5NUxNTuf https://t.co/4AIrbl39s6",
+    "createdAt": "Sun Nov 29 05:27:04 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497225,
+      "friendsCount": 3378,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYRN_BGWsAAiI2r.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2126910672420438038",
+    "fullText": "Explore math book best-sellers, whether to build your own mathematics skillset or to help others build their math confidence. Start exploring here: https://t.co/ywIDPvksap\n\nBecome Math-ish! — thnx @joboaler 🏆\n\nMath-ish = Finding Meaning in Mathematics: https://t.co/9aFKpx9k7q https://t.co/qGAUk1VIOW",
+    "createdAt": "Sun Nov 29 05:26:35 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497225,
+      "friendsCount": 3378,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYRN6AMXcAArLMG.jpg",
+      "https://pbs.twimg.com/media/HYRN6ANWkAAP_JN.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2126910585287639165",
+    "fullText": "Volume 1 - Notes and Problems in Number Theory: https://t.co/NnZoRpIz8A\n\nVolume 2 - Notes and Problems in Number Theory: https://t.co/iu6skscGPz\n\n#Mathematics https://t.co/Op3obHuaAP",
+    "createdAt": "Sun Nov 29 05:26:14 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497225,
+      "friendsCount": 3378,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYRNzG5WgAAGbYE.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2126910467230626162",
+    "fullText": "Math as a Language for Statistics: https://t.co/fptAIWge8F\n\n#Mathematics https://t.co/49TnIX4qHG",
+    "createdAt": "Sun Nov 29 05:25:46 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497225,
+      "friendsCount": 3378,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYRNtDwXcAARE5_.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2126910364046459226",
+    "fullText": "The Philosophy of Space and Time: https://t.co/wkuA7CJt4k\n\nAmazon Summary: \"A brilliantly clear and penetrating exposition of developments in physical science and mathematics brought about by the advent of non-Euclidean geometries, including in-depth coverage of the foundations of geometry, the theory of time, Einstein's theory of relativity and its consequences, other key topics.\"",
+    "createdAt": "Sun Nov 29 05:25:21 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497225,
+      "friendsCount": 3378,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYRNnW0WIAA7UB0.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2126910266009174278",
+    "fullText": "A Collection of Short Mathematical Stories [or \"Mathematics Short Stories\"]: https://t.co/uxUfV0MPVB\n\n...Stories inspired by students’ interests in a variety of areas other than mathematics but which are fundamentally powerfully connected to mathematics. https://t.co/UpJRtYIpLD",
+    "createdAt": "Sun Nov 29 05:24:58 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497225,
+      "friendsCount": 3378,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYRNisTW8AIrvBI.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2126910186057277729",
+    "fullText": "Machine Learning — An Applied Mathematics Introduction: https://t.co/y5aFZXmiNW https://t.co/ZYzs9Q72GK",
+    "createdAt": "Sun Nov 29 05:24:39 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497225,
+      "friendsCount": 3378,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYRNeGoXgAAIt5I.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2126910106411340249",
+    "fullText": "Financial Mathematics: Exercises and Solutions\n\nGet the book here: https://t.co/92QAXo2x9S https://t.co/DuF0jBC1VI",
+    "createdAt": "Sun Nov 29 05:24:20 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497225,
+      "friendsCount": 3378,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYRNXUoXQAAEICA.jpg",
+      "https://pbs.twimg.com/media/HYRNXUnXQAAWFK2.jpg",
+      "https://pbs.twimg.com/media/HYRNXUpXIAAPIvd.jpg",
+      "https://pbs.twimg.com/media/HYRNXUnWMAAYFFK.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2126909989906235501",
+    "fullText": "Mathematics — the foundation for Data Science and Machine Learning → Learn Beginning, Intermediate, and Advanced Calculus here: https://t.co/bCeAHemmyM https://t.co/eHuLCqGPQD",
+    "createdAt": "Sun Nov 29 05:23:52 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497225,
+      "friendsCount": 3378,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYRNORtWsAAb4ko.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2126909834994044930",
+    "fullText": "“Bayesian Modeling and Computation in Python” available at https://t.co/KTTnADiw50\n—————\n#Mathematics #DataScience #DataScientist https://t.co/uTRmzwgv6m",
+    "createdAt": "Sun Nov 29 05:23:15 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497225,
+      "friendsCount": 3378,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYRNKQGWMAALpk0.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2126909766064816293",
+    "fullText": "“Revolutions In Mathematics (Problem Solving in Mathematics and Beyond)”\n\nSee it at https://t.co/Y9OKoed6yz https://t.co/1kimtE3Urh",
+    "createdAt": "Sun Nov 29 05:22:58 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497225,
+      "friendsCount": 3378,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYRNEcKWYAAhRUo.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2126909665556549937",
+    "fullText": "The Unreasonable Effectiveness of Mathematics in the Natural Sciences (particularly in Physics)\n⬇️\nLearn about it: https://t.co/1bltKg8FYP\n+\nEugene Wigner’s original paper: https://t.co/wVWo1ePWv1\n++\nGet this book that celebrates Math in everyday life: https://t.co/q0o3tlcVBY https://t.co/f8zwhunZ65",
+    "createdAt": "Sun Nov 29 05:22:34 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497225,
+      "friendsCount": 3378,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYRMhI_XwAAFqXf.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2126909059735699782",
+    "fullText": "Beginning in Algebraic Geometry (Undergraduate Texts in Mathematics): https://t.co/LiotlHhqOp \n[Open Access] https://t.co/w8kdZYOT37",
+    "createdAt": "Sun Nov 29 05:20:10 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497225,
+      "friendsCount": 3378,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYRMXbEWcAEytYZ.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2126908892236189946",
+    "fullText": "Introduction to Differential Geometry of Space Curves and Surfaces: https://t.co/lfZJ7mqJ5O \n\n#Mathematics https://t.co/0GIAJUFvx2",
+    "createdAt": "Sun Nov 29 05:19:30 +0000 2026"
+  },
+  {
+    "user": {
       "screenName": "PeterDiamandis",
       "name": "Peter H. Diamandis, MD",
       "profileImageUrl": "https://pbs.twimg.com/profile_images/1270804940936503296/oVhO8Njn_normal.jpg",
@@ -262,6 +1095,24 @@
     "tweetUrl": "https://x.com/DeepLearningAI/status/2126776616802021670",
     "fullText": "Search quality sets the ceiling for any agent.\n\nEvan Rimer (Tavily) on training agents to ask better questions, read the right pages and know when to stop searching.\nTuesday, Dec 1, Track two.\n\n📅November 30–December 1, 2026 · Chelsea Piers, New York\n🎟Get your tickets: https://t.co/LsExGKAbkv\n\n#AIDev #DeepLearningAI #AIAgents",
     "createdAt": "Sat Nov 28 20:33:53 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "PhilipJohnston",
+      "name": "Philip Johnston",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1815244625877360640/cZGEMkwm_normal.jpg",
+      "description": "Co-Founder & CEO of @Starcloud_ | Co-Founder & CEO of @FermiExplorer",
+      "followersCount": 33869,
+      "friendsCount": 1246,
+      "location": "Redmond, WA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYO4VIxXwAER74W.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/PhilipJohnston/status/2126746126858739860",
+    "fullText": "Time to debunk Yann LeCun @ylecun \n\nYann’s argument against orbital data centers is based on an absurd premise: that the International Space Station is a sensible engineering benchmark for a mass-produced, uncrewed, compute-optimised spacecraft.\n\nLet’s look at the numbers:\n\n1. Radiators. Yann assumes 5,000 kg of radiators to cool a 120 kW GPU rack, based on the ISS. That’s an astonishing 50 kg per square meter. NASA was designing double-sided radiator panels at 3.7 kg per square meter over 20 years ago. Moreover, GPUs can operate at higher temperatures than the ISS thermal control system, and radiative heat rejection scales with the fourth power of absolute temperature. Apparently, several decades of thermal engineering progress can be conveniently ignored.\n\n2. Solar panels. Yann assumes 1,000 square meters to generate 120 kW. Even inexpensive 22%-efficient silicon solar cells would require approximately half that area, including reasonable system losses. There is no need to invoke any exotic future technology here.\n\n3. Launch mass. These inflated assumptions lead him to an 8,000 kg spacecraft per GPU rack. A purpose-built system targeting 3,000 kg (or a lot less!) is considerably more reasonable. Unsurprisingly, designing a spacecraft to cool GPUs is different from designing one to keep astronauts alive.\n\n4. Launch costs. Yann starts by assumes $75 million to launch a single GPU rack and brings it down to millions. At a future launch price of $100/kg (starship is designed for much less), a 3,000 kg system would cost $300,000 to launch. Meanwhile, the same rack on Earth would consume approximately $630,000 of electricity over five years at $0.10/kWh, including cooling overhead.\n\n5. Scale. Yann claims that a terawatt of orbital compute would require launching over a million International Space Stations. Even using his own inflated mass assumptions, his arithmetic is off by more than 6x when comparing mass. With slightly optimised designs, it could be closer to 60,000 ISS masses.\n\n6. Nuclear power. Having assumed remarkably little technological progress in space infrastructure, Yann then casually assumes we will solve the terrestrial energy bottleneck by building vast numbers of new nuclear power plants. An interesting asymmetry in technological optimism.\n\nThere are legitimate engineering and economic challenges to orbital data centers. Nobody working seriously in this field disputes that.\n\nBut using a human-rated space station designed in the 1980s and 1990s as the benchmark for future industrial space infrastructure is ridiculous.\n\nThe laws of physics are not the problem here. The assumptions are.",
+    "createdAt": "Sat Nov 28 18:32:44 +0000 2026"
   },
   {
     "user": {
