@@ -1,6 +1,590 @@
 [
   {
     "user": {
+      "screenName": "paulg",
+      "name": "Paul Graham",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1824002576/pg-railsconf_normal.jpg",
+      "description": "",
+      "followersCount": 5385661,
+      "friendsCount": 806,
+      "location": ""
+    },
+    "images": [],
+    "videos": [],
+    "tweetUrl": "https://x.com/paulg/status/2127539856800989584",
+    "fullText": "All mediocre software is going to get hacked. Which is most software.\n\nhttps://t.co/qEPTnwkzXI",
+    "createdAt": "Mon Nov 30 23:06:44 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "DeepLearningAI",
+      "name": "DeepLearning.AI",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/2099541018089607169/6_ec0Cx__normal.jpg",
+      "description": "We are an education technology company with the mission to grow and connect the global AI community.",
+      "followersCount": 359823,
+      "friendsCount": 113,
+      "location": "United States"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYaJi8yXgAAYHiv.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/DeepLearningAI/status/2127539111112102236",
+    "fullText": "At AI Dev, Paul Ford (Aboard’s President and columnist at The New York Times) gave a freewheeling pep talk for software engineers. It traversed the history and prehistory of AI, from the invention of dice 12000 years ago to the research programs of the 1980s and 1990s.\n\n“Humans love to strap random statistical engines together to produce linguistic artifacts,” Ford said. “We’re always doing it, and it’s always freaking us out,” but the process is actually very normal. It wasn’t invented in Silicon Valley four or ten or even seventy years ago: It’s a part of the ongoing human encounter with technology.\n\nThe goal for those of us living with this new/old technology is to find new ways to be meaningful and useful, to try to turn these stochastic outputs into meaningful artifacts, and be thoughtful practitioners of our technological crafts. And to meet our deadlines.",
+    "createdAt": "Mon Nov 30 23:03:46 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "StanfordHAI",
+      "name": "Stanford HAI",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/2115222949242482688/yxgI74X0_normal.jpg",
+      "description": "@Stanford Institute for Human-Centered AI. Advancing AI and data science research, education, policy, and practice to improve the human condition.",
+      "followersCount": 110530,
+      "friendsCount": 605,
+      "location": "Stanford, CA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYaJG5FXMAAlQcY.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/StanfordHAI/status/2127538630075810010",
+    "fullText": "AI investment signals confidence in future value, but public sentiment and early labor data tell a more uneven story. Is the future being financed the one people want? We'll keep tracking it in the 2027 AI Index, due April 2027. https://t.co/vNrQWj3zBR https://t.co/LKgnk1urm8",
+    "createdAt": "Mon Nov 30 23:01:51 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "AnthropicAI",
+      "name": "Anthropic",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_normal.jpg",
+      "description": "We're an AI safety and research company that builds reliable, interpretable, and steerable AI systems. Talk to our AI assistant @claudeai on https://t.co/FhDI3KQh0n.",
+      "followersCount": 1988154,
+      "friendsCount": 2,
+      "location": ""
+    },
+    "images": [],
+    "videos": [],
+    "tweetUrl": "https://x.com/AnthropicAI/status/2127538548119339339",
+    "fullText": "Today, we released a set of theoretical papers on lattice cryptography—a method of protecting data with extremely complex encryption, using math problems thought to be unsolvable even by quantum computers. This is part of our ongoing work on evaluating our models and on making cryptographic security harder to attack.\n\nThe results do not have practical, real-world consequences for today’s security systems. The main result from one paper is an algorithm that, in theory, solves some of the math problems behind two “post-quantum” standards (ML-KEM and ML-DSA) on quantum computers asymptotically faster than previously-known methods. But it does so only for very large key sizes (much larger than are used in reality; key size is the length of the data string used when protecting or verifying information).\n\nFor real-world key sizes, the method is still dramatically slower than the methods that already exist. We tested whether it could be extended to pose a practical threat to widely-deployed security schemes—it could not. We still believe that ML-KEM and ML-DSA are two of the strongest public key algorithms available. These results do, however, lower our long-term confidence in structured lattices, on which both schemes rely; we see the results as a limited signal that weaknesses in structured lattices could be found in the future. Notably, though, the other three papers we’re releasing today raise our overall confidence in unstructured lattices.\n\nWe shared these results, which were found using unreleased Claude models, in draft form with a group of outside cryptographers and the US government. The group’s statement is available at the link below. We are now publishing the most impactful full papers and proofs so that others can test the work, find its limits, and use it to guide stronger standards. We recommend continuing the transition to post-quantum cryptography, using hybrid setups and agile systems that can be switched quickly if flaws are found in any given method.\n\nThe statement can be found here: https://t.co/dJ6eM3aZM3\n\nAll four papers are available here: https://t.co/m8GOB0kRx8",
+    "createdAt": "Mon Nov 30 23:01:32 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "OpenAIDevs",
+      "name": "OpenAI Developers",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/2022002720971096064/l3Kyt4qt_normal.jpg",
+      "description": "Official updates for developers building with Codex & the OpenAI Platform • Service status: https://t.co/kZwnwdYYEq",
+      "followersCount": 486853,
+      "friendsCount": 2,
+      "location": ""
+    },
+    "images": [],
+    "videos": [
+      "https://video.twimg.com/amplify_video/2127535343629107200/vid/avc1/1920x1080/EyMHdPHWfS_HaFBM.mp4?tag=16"
+    ],
+    "tweetUrl": "https://x.com/OpenAIDevs/status/2127535412822659537",
+    "fullText": "Codex can now use a browser and desktop in Codex Cloud to build and test features or reproduce bugs. Try the app yourself via a private preview link or connect over SSH.\n\nStart in the Default environment without a repo, or create an environment with a @github or @gitlab repo. https://t.co/0UTO4aPMIe",
+    "createdAt": "Mon Nov 30 22:49:04 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "paulg",
+      "name": "Paul Graham",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1824002576/pg-railsconf_normal.jpg",
+      "description": "",
+      "followersCount": 5385661,
+      "friendsCount": 806,
+      "location": ""
+    },
+    "images": [],
+    "videos": [],
+    "tweetUrl": "https://x.com/paulg/status/2127529461818040792",
+    "fullText": "Something I told 14 yo: When people copy something, they don't know which of its features are essential, so they always also copy a bunch of things that don't matter. In fact that's one way to identify a copy — when it reproduces completely random features of the original.",
+    "createdAt": "Mon Nov 30 22:25:25 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497275,
+      "friendsCount": 3379,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYZ_i2wWQAE4wdI.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2127528359932449263",
+    "fullText": "All the Math You Missed (But Need to Know for Graduate School) [2nd Edition]: https://t.co/o4XPnCCNrv \n\nAmazon Summary: \"Beginning graduate students in mathematical sciences and related areas in physical and computer sciences and engineering are expected to be familiar with a daunting breadth of mathematics, but few have such a background. This bestselling book helps students fill in the gaps in their knowledge. Thomas A. Garrity explains the basic points and a few key results of all the most important undergraduate topics in mathematics, emphasizing the intuitions behind the subject. The explanations are accompanied by numerous examples, exercises and suggestions for further reading that allow the reader to test and develop their understanding of these core topics.\"\n\n——————\n#Mathematics #LinearAlgebra #Calculus #Topology #NumberTheory #Combinatorics #Algorithms #AnalyticGeometry",
+    "createdAt": "Mon Nov 30 22:21:03 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497275,
+      "friendsCount": 3379,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYZ_SoqXAAAHUow.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2127527839658303746",
+    "fullText": "The Linear Algebra a Beginning Graduate Student Ought to Know: https://t.co/3R3dFAV0ig\n\n#Mathematics #Math https://t.co/voEqhTzXVP",
+    "createdAt": "Mon Nov 30 22:18:59 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497275,
+      "friendsCount": 3379,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYZ_HPYW0AEbDNY.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2127527645189443839",
+    "fullText": "The Mathematics of Large Language Models — Machine Learning Theory Made Readable, including LLMs, Transformers, Diffusion, Neural Networks, Optimization, and Generative AI: https://t.co/apkgQSWRDw\n\nRevised and updated September 2026\n\nIncludes:\n🔶46 original diagrams and figures\n🔶879 displayed equations\n🔶12,000+ mathematical expressions\n🔶17 connected chapters\n🔶Desktop cheat sheet",
+    "createdAt": "Mon Nov 30 22:18:12 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "tszzl",
+      "name": "roon",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1918970926668054530/fy-ZsgJ7_normal.jpg",
+      "description": "“ceterum censeo we must pace the frontier of global machine intelligence progress”",
+      "followersCount": 515576,
+      "friendsCount": 14346,
+      "location": "San Francisco, CA"
+    },
+    "images": [],
+    "videos": [],
+    "tweetUrl": "https://x.com/tszzl/status/2127521777555325412",
+    "fullText": "it seems like my interactions with models both in and outside of work are like 20% setting direction and 80% saying yes yes yes to various permissions requests",
+    "createdAt": "Mon Nov 30 21:54:53 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "arena",
+      "name": "Arena.ai",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/2017015061454438400/iNKfXZ_I_normal.jpg",
+      "description": "Where AI meets the real world. We measure and advance the frontier of AI through community-driven evaluation. We’re hiring → https://t.co/XBZCrseaWF",
+      "followersCount": 245095,
+      "friendsCount": 225,
+      "location": "US"
+    },
+    "images": [],
+    "videos": [
+      "https://video.twimg.com/amplify_video/2127520822084648960/vid/avc1/1080x1080/ERT5szBOxbCwaWhz.mp4?tag=29"
+    ],
+    "tweetUrl": "https://x.com/arena/status/2127521039370612744",
+    "fullText": "Agent Arena Index: @thinkymachines is climbing.\n\nUpon entering Agent Arena, Inkling 2 Small scored 1117 pts, making Thinking Machines the #1 U.S. lab for open-weight models. Today, the lab ranks #3 overall in this category, just behind @TencentHunyuan with Hy4 and @Kimi_Moonshot with Kimi K3.1 Pro.\n\nBefore Inkling 2 Small, the lab trailed leading Chinese labs and U.S. labs like NVIDIA and Reflection.\n\nSee Thinking Machines’ progress in the Code Arena: WebDev in thread.",
+    "createdAt": "Mon Nov 30 21:51:57 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "fchollet",
+      "name": "François Chollet",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/2006806326140350470/Kd5oZv-f_normal.jpg",
+      "description": "Co-founder @ndea. Co-founder @arcprize. Creator of Keras and ARC-AGI. Author of 'Deep Learning with Python'.",
+      "followersCount": 762533,
+      "friendsCount": 834,
+      "location": "United States"
+    },
+    "images": [],
+    "videos": [],
+    "tweetUrl": "https://x.com/fchollet/status/2127517058871251283",
+    "fullText": "The human mind is an infosec nightmare. Over decades, propaganda techniques have perfected the exploitation of the exact same bugs. They never get patched. Now AI will take over that optimization work.",
+    "createdAt": "Mon Nov 30 21:36:08 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497275,
+      "friendsCount": 3379,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYZ0SyGXwAAaO-h.jpg",
+      "https://pbs.twimg.com/media/HYZ0zg8W8AEL4HX.jpg",
+      "https://pbs.twimg.com/media/HYZ03hwW4AA3yZx.jpg"
+    ],
+    "videos": [
+      "https://video.twimg.com/tweet_video/HYZz7b0WIAAPyJy.mp4"
+    ],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2127516452735619446",
+    "fullText": "RAG vs. GraphRAG vs. Agentic RAG\n\nInfographic source: https://t.co/EIscrGeRr6\n\nAgentic AI with RAG 2.0 book: https://t.co/ZjRTwvow0m\n\nSee more GraphRAG and Agentic RAG books: https://t.co/fEceEiKZJp https://t.co/nftELk3zra",
+    "createdAt": "Mon Nov 30 21:33:44 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "PeterDiamandis",
+      "name": "Peter H. Diamandis, MD",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1270804940936503296/oVhO8Njn_normal.jpg",
+      "description": "Exec. Chairman @XPRIZE @fountainlife_hq (and others) Working to extend human healthspan. Curator @Abundance360 & @moonshots_pod",
+      "followersCount": 424611,
+      "friendsCount": 937,
+      "location": ""
+    },
+    "images": [],
+    "videos": [],
+    "tweetUrl": "https://x.com/PeterDiamandis/status/2127515723673084068",
+    "fullText": "Did you know that in 2025, solar generated more electricity worldwide than nuclear for the first time? Nuclear has had about 70 years to build its fleet. Solar's boom is barely around 15 years old. Imagine the potential we can achieve if we could harness just 0.1% up from the current 0.0003%...",
+    "createdAt": "Mon Nov 30 21:30:50 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "LangChain",
+      "name": "LangChain",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/2028336270431453184/jRRpLAdG_normal.jpg",
+      "description": "Own your intelligence.\n\nMakers of LangSmith, @LangChain_OSS, and @LangChain_JS.",
+      "followersCount": 276633,
+      "friendsCount": 214,
+      "location": ""
+    },
+    "images": [],
+    "videos": [
+      "https://video.twimg.com/amplify_video/2127494156108926976/vid/avc1/1920x1080/RTKqihumgl1uscB4.mp4?tag=29"
+    ],
+    "tweetUrl": "https://x.com/LangChain/status/2127515514008154214",
+    "fullText": "Libraries like Deep Agents get you from an idea to a working agent quickly. \n\nThe harder questions start when that agent must run in production for real users.\n\nIn 2 mins, this vid breaks down a production agent into three parts, and shows which pieces Managed Deep Agents handles for you.\n\n🎓 Want to learn more? Enroll for free: https://t.co/3PBxTUVGbX",
+    "createdAt": "Mon Nov 30 21:30:00 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497275,
+      "friendsCount": 3379,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYZovQMWcAAqCWw.jpg",
+      "https://pbs.twimg.com/media/HYZsbGkW4AEK5lv.png",
+      "https://pbs.twimg.com/media/HYZt9l5XgAE9bPt.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2127509180756160734",
+    "fullText": "Grokking Statistics — A friendly guide for beginners: https://t.co/K5ngHEKcCt\n\nI just received my copy of this 352-page \"very friendly\" book from @ManningBooks.\n\nThe chapters are very inviting:\n1. Why you should care about statistics\n---Who can benefit from learning statistics\n---Data is everywhere!\n---Analytical proficiency\n---Studies, noise, and ethics\n---Statistics vs. machine learning\n---Do I need to know Python?\n---The general idea of statistics\n2. Meet you data!\n---What is data?\n---Samples and populations\n---Numeric systems and data types\n---Mean, median, percentile, and mode\n---Variance and standard deviation\n---Real-world example with tornadoes\n3. There's a chance\n---Probability crash course\n---Probability distributions\n---Create a Monte Carlo Simulation\n4. The grand exhibit of normality\n---[11 subsections - 37 pages - see screenshot]\n5. Sample size superpowers\n---Central limit theorem (CLT)\n---Confidence intervals (CI)\n---Smaller samples with t-distribution\n---CLT and CI for proportions\n6. Coincidence? I think not!\n---Hypothesis testing big ideas\n---Two-tailed tests\n---One-tailed tests\n---Hypothesis testing with small samples\n---Hypothesis testing with proportions\n---Independent samples\n7. Numbers go up (or down)\n---Correlation\n---Linear regression\n---Real-world example\n8. Yes, no, or maybe not?\n---Logistic regression\n---Verifying classification models\n9. Crimes against data: Statistics done wrong\n---Importance of reading past headlines\n---Confounding variables\n---Data bias\n---The operating domain\n---P-hacking\n10. The statistics career survival guide\n---Statistics in the real world\n---Adjacent skills to learn\n---Putting the cart before the horse\n---Thriving against economics & politics\n---Be analysis-driven, not data-driven\n\nSOURCE for Cartoon: https://t.co/Ln4V6OReHp",
+    "createdAt": "Mon Nov 30 21:04:50 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "LangChain",
+      "name": "LangChain",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/2028336270431453184/jRRpLAdG_normal.jpg",
+      "description": "Own your intelligence.\n\nMakers of LangSmith, @LangChain_OSS, and @LangChain_JS.",
+      "followersCount": 276633,
+      "friendsCount": 214,
+      "location": ""
+    },
+    "images": [],
+    "videos": [],
+    "tweetUrl": "https://x.com/LangChain/status/2127508617054044571",
+    "fullText": "Arrived at re:Invent?\n\nJoin us tonight for the LangChain AI Leaders’ Dinner.\n\n🍝 Handmade pasta\n⛲️ A view of the Bellagio fountains\n💻 Peers on the same problems you are: evaluating agents before they ship, debugging in production, and meeting data residency + compliance requirements. \n\nNo slides and no pitches. It’s just a few of us from LangChain and a group of leaders talking about what’s working and what isn’t. \n\nhttps://t.co/fqfXed8JBL",
+    "createdAt": "Mon Nov 30 21:02:36 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "AnimaAnandkumar",
+      "name": "Prof. Anima Anandkumar",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/2092855511029006336/DCV19usT_normal.jpg",
+      "description": "AI+Science, Co-Founder @accelerated_u, Bren Professor @caltech, Time100, Fmr Sr Director of #AI research @nvidia Fmr Principal Scientist @awscloud",
+      "followersCount": 46940,
+      "friendsCount": 2465,
+      "location": ""
+    },
+    "images": [],
+    "videos": [],
+    "tweetUrl": "https://x.com/AnimaAnandkumar/status/2127506232592527603",
+    "fullText": "Proud to be a finalist for the @ndtv Global Indian of the year award https://t.co/BanlP7REkx",
+    "createdAt": "Mon Nov 30 20:53:07 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "DeepLearningAI",
+      "name": "DeepLearning.AI",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/2099541018089607169/6_ec0Cx__normal.jpg",
+      "description": "We are an education technology company with the mission to grow and connect the global AI community.",
+      "followersCount": 359823,
+      "friendsCount": 113,
+      "location": "United States"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYZrl4bXUAAHS3_.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/DeepLearningAI/status/2127506175230873797",
+    "fullText": "In a conversation with Andrew Ng, Yann LeCun advocated for world models (not exclusively LLMs) and open models (not proprietary systems trained and delivered by a few companies). AI is a jagged frontier, he said — intelligence in a few areas doesn’t extend to others.\n\n“It’s a funny conclusion for an AI conference,” said Andrew Ng, “but it’s true: AI just doesn’t work that well.”\n\n“It’s amazing what it does!” responded LeCun. “But we’re not done. We are far from the intelligence we observe in humans and animals. The smartest AI systems don’t have the level of understanding of physical world that a house cat has. The physical world is way more difficult than mathematics, language, and code.” He says too many companies (Anthropic chief among them) are advocating for their own interests (extending proprietary LLMs to all domains) rather than taking a more comprehensive view of intelligence and what it makes possible.",
+    "createdAt": "Mon Nov 30 20:52:53 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "databricks",
+      "name": "Databricks",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/2070268421615333376/SZUvhQiQ_normal.jpg",
+      "description": "Databricks is the Data + AI company, helping organizations build and scale data and AI apps, analytics and agents.",
+      "followersCount": 100924,
+      "friendsCount": 1116,
+      "location": "HQ: San Francisco, CA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYZq8QEW4AAfcxe.jpg",
+      "https://pbs.twimg.com/media/HYZq8ygXEAA3b31.jpg",
+      "https://pbs.twimg.com/media/HYZq9ITWkAAGY3d.jpg",
+      "https://pbs.twimg.com/media/HYZq9s5W0AAymy8.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/databricks/status/2127505491257434127",
+    "fullText": "We're live at AWS #reInvent in Las Vegas!\n\nThis week, we're showing how organizations are putting their data to work with AI on AWS, with the context, control, and choice needed to build and scale with confidence.\n\nIf you're here, stop by booth #845 to meet the team and explore the latest innovations across Genie, Lakebase, Unity Gateway, and more.\n\nWe'll also be joined by customers sharing how they're putting data and AI to work in the real world.\n\nExplore what's happening this week: https://t.co/U2tP7CJpJ4",
+    "createdAt": "Mon Nov 30 20:50:10 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "PeterDiamandis",
+      "name": "Peter H. Diamandis, MD",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1270804940936503296/oVhO8Njn_normal.jpg",
+      "description": "Exec. Chairman @XPRIZE @fountainlife_hq (and others) Working to extend human healthspan. Curator @Abundance360 & @moonshots_pod",
+      "followersCount": 424611,
+      "friendsCount": 937,
+      "location": ""
+    },
+    "images": [],
+    "videos": [],
+    "tweetUrl": "https://x.com/PeterDiamandis/status/2127500793599148363",
+    "fullText": "https://t.co/iXH5bOWyBv",
+    "createdAt": "Mon Nov 30 20:31:30 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "omarsar0",
+      "name": "elvis",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/939313677647282181/vZjFWtAn_normal.jpg",
+      "description": "Building and measuring frontier intelligence @dair_ai • Prev: Meta AI | Galactica LLM | Papers with Code | Elastic | PhD",
+      "followersCount": 332027,
+      "friendsCount": 1628,
+      "location": "DAIR.AI Academy"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYZkrNUXkAAnGwC.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/omarsar0/status/2127500300059824341",
+    "fullText": "If you are looking to understand how you can better scale with agent swarms, I think this is a great paper on the topic. \n\nIt argues that test-time compute scales better with parallel agents, which, imo, is still largely underexplored.\n\nThere is also a lot of debate about whether to run many independent agents or one large team of collaborating agents.\n\nThis work suggests that instead of scaling up one big agent team, you should split the same budget into small teams with a verifier. This verifier is one of the workhorses of agent swarms. \n\nThis work finds a good option. Split the budget into many small teams, run them in parallel, and keep the best team's verified result.\n\nWith a 27B model and 100 agents, ten teams of ten beat 100 independent agents on 10 of 12 long-horizon tasks, including GPU kernels, formal proofs, and exploit development. \n\nThey also beat a single team of 100 on all four tasks where it was run. At equal dollar cost, they beat a frontier model on half the tasks.\n\nThey show that a simple statistical model explains why this works. Independent agents have a low average score, and one big team produces a single result with no variance to exploit. Many small teams combine a high average with many draws.\n\nPaper: https://t.co/HIrrMIDBSv\n\nChat with Paper: https://t.co/Psc18l2rTl",
+    "createdAt": "Mon Nov 30 20:29:33 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "LangChain",
+      "name": "LangChain",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/2028336270431453184/jRRpLAdG_normal.jpg",
+      "description": "Own your intelligence.\n\nMakers of LangSmith, @LangChain_OSS, and @LangChain_JS.",
+      "followersCount": 276633,
+      "friendsCount": 214,
+      "location": ""
+    },
+    "images": [],
+    "videos": [
+      "https://video.twimg.com/ext_tw_video/2127493784774533120/pu/vid/avc1/1280x720/-oChy5S8casfedWC.mp4?tag=12"
+    ],
+    "tweetUrl": "https://x.com/LangChain/status/2127493801572749797",
+    "fullText": "LangSmith now tracks the people using your agent.\n\nAdd a user_id to your trace metadata and you can:\n✅ See which user is behind every trace\n✅ Group any chart by user, like cost per user\n✅ Open the Users page to see each user's traces and spend\n\nDocs ➡️ https://t.co/YDQuljwgZ2 https://t.co/Bu7a5evu5Z",
+    "createdAt": "Mon Nov 30 20:03:43 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "_akhaliq",
+      "name": "AK",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1451191636810092553/kpM5Fe12_normal.jpg",
+      "description": "AI research paper tweets, ML @Gradio (acq. by @HuggingFace 🤗) dm for promo ,submit papers here: https://t.co/UzmYN5XOCi",
+      "followersCount": 545854,
+      "friendsCount": 3124,
+      "location": ""
+    },
+    "images": [],
+    "videos": [
+      "https://video.twimg.com/amplify_video/2127492694633230336/vid/avc1/1920x1080/HsS6VYCFq1KCinGt.mp4?tag=29"
+    ],
+    "tweetUrl": "https://x.com/_akhaliq/status/2127492766620139744",
+    "fullText": "Agentic LongLive\n\nAsynchronous Agentic Memory for Long Video Generation\n\npaper: https://t.co/qnqtTQylSe https://t.co/lK0goakGgz",
+    "createdAt": "Mon Nov 30 19:59:37 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497275,
+      "friendsCount": 3379,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYZebSOWkAE7Jva.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2127491770141323443",
+    "fullText": "Storytelling with Data — Data Visualization Guide for Business Professionals: https://t.co/limCjP5Pnr https://t.co/q1cHFHXcB9",
+    "createdAt": "Mon Nov 30 19:55:39 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497275,
+      "friendsCount": 3379,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYZeKKcXgAA6aoM.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2127491456038236530",
+    "fullText": "A Random Walk Down Wall Street — The Best Investment Guide That Money Can Buy: https://t.co/bOeLFBQzHm https://t.co/vUdv7xaxDK",
+    "createdAt": "Mon Nov 30 19:54:24 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "_akhaliq",
+      "name": "AK",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1451191636810092553/kpM5Fe12_normal.jpg",
+      "description": "AI research paper tweets, ML @Gradio (acq. by @HuggingFace 🤗) dm for promo ,submit papers here: https://t.co/UzmYN5XOCi",
+      "followersCount": 545854,
+      "friendsCount": 3124,
+      "location": ""
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYZeJWQbsAAH00g.png"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/_akhaliq/status/2127491410987499589",
+    "fullText": "Replay, Don't Resample\n\nOff-Policy Consolidation of Long-Horizon RL Experts\n\npaper: https://t.co/NUo1K3v2HH https://t.co/bP5EyZYYUV",
+    "createdAt": "Mon Nov 30 19:54:13 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497275,
+      "friendsCount": 3379,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYZd55pWsAArF_s.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2127491259333779952",
+    "fullText": "SQL for Data Analytics — Analyze data effectively, uncover insights and master advanced SQL for real-world applications: https://t.co/LL1nJBWMDA \n[4th Edition. From @PacktPublishing] https://t.co/qIPLMCAU9T",
+    "createdAt": "Mon Nov 30 19:53:37 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497275,
+      "friendsCount": 3379,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYZcoQ5XkAABkH-.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2127490812707573833",
+    "fullText": "Brilliant! Two words: WISH LIST!\n\nWhoever thought to invent this e-Calendar deserves a big prize. This auto-synchs all of your family's various calendars color-coded in one physical device (on the wall, on the shelf, wherever): https://t.co/SrEg0rIamx\n[Cyber Monday deal expires tonight]\n\nBe sure to watch the video reviews!",
+    "createdAt": "Mon Nov 30 19:51:51 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "_akhaliq",
+      "name": "AK",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1451191636810092553/kpM5Fe12_normal.jpg",
+      "description": "AI research paper tweets, ML @Gradio (acq. by @HuggingFace 🤗) dm for promo ,submit papers here: https://t.co/UzmYN5XOCi",
+      "followersCount": 545854,
+      "friendsCount": 3124,
+      "location": ""
+    },
+    "images": [],
+    "videos": [
+      "https://video.twimg.com/amplify_video/2127490722991673344/vid/avc1/1920x1080/lCoyDzDkWiDpNeMS.mp4?tag=29"
+    ],
+    "tweetUrl": "https://x.com/_akhaliq/status/2127490797729980637",
+    "fullText": "VideoCoS\n\nWhen Do Executable World States Help Video Reasoning and Generation?\n\npaper: https://t.co/FIHUPiv49X https://t.co/ZnIqKlOr17",
+    "createdAt": "Mon Nov 30 19:51:47 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497275,
+      "friendsCount": 3379,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYZUTKsXoAA6N9h.jpg",
+      "https://pbs.twimg.com/media/HYZYKS8XQAAcoG5.jpg",
+      "https://pbs.twimg.com/media/HYZYVRcWcAAeBSV.jpg",
+      "https://pbs.twimg.com/media/HYZYhMMWkAEZtfd.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2127485719547367547",
+    "fullText": "THE NEW ROBOTICS in THE AGE OF AI\n\n\"Modern Robotics: Mechanics, Planning, and Control\" at https://t.co/fuldxnbnMM\n[23% OFF limited Cyber Monday deal]\n\n\"AI for Robotics\" at https://t.co/210x2whdwo\n\n\"Mastering ROS 2 for Robotics Programming\" at https://t.co/PNj2PB3iSa\n\n\"Probabilistic Robotics\" at https://t.co/bMkKshlsGi",
+    "createdAt": "Mon Nov 30 19:31:36 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "sama",
+      "name": "Sam Altman",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/2046764873200394240/r7BxVezs_normal.jpg",
+      "description": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
+      "followersCount": 6474516,
+      "friendsCount": 1034,
+      "location": "SF"
+    },
+    "images": [],
+    "videos": [],
+    "tweetUrl": "https://x.com/sama/status/2127475421830852976",
+    "fullText": "We need limits on how smart superintelligence can get relative to people; these limits can increase over time as confidence in safety measures increases and as human capabilities grow.\n\nWe need this because we must ensure that people remain in control of the future.\n\nAI systems vastly beyond our understanding may also be beyond our control. In the immediate term, the limiters on progress will be around monitorability and alignment, but soon society will have to decide how much smarter than people we are comfortable with AI becoming, and this is a very deep question.\n\nThis is a high-level idea, and the details will matter a lot, but it seems quite important.  It is not a natural position for me to be excited about, but I am. I love technology, and I love technological acceleration, but I love people more.\n\nhttps://t.co/DrJH4BF1jE",
+    "createdAt": "Mon Nov 30 18:50:41 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "quasicoh",
+      "name": "Kevin Lin",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/2089936888371335170/kCXVfqme_normal.jpg",
+      "description": "Father, husband, member of technical staff.\nCurrently: @abundant_labs.\nPreviously: @waymo, @google, PhD @ucberkeley.",
+      "followersCount": 1894,
+      "friendsCount": 609,
+      "location": "SF"
+    },
+    "images": [],
+    "videos": [],
+    "tweetUrl": "https://x.com/quasicoh/status/2127415605062156384",
+    "fullText": "When people still use the term “prompting” it makes me cringe. That term is like a year outdated by now? It’s as bad as “stochastic parrot” at this point. How you prompt AI doesn’t matter anymore.",
+    "createdAt": "Mon Nov 30 14:53:00 +0000 2026"
+  },
+  {
+    "user": {
       "screenName": "Alibaba_Qwen",
       "name": "Qwen",
       "profileImageUrl": "https://pbs.twimg.com/profile_images/2064231947149377536/Ab70PxT5_normal.jpg",
