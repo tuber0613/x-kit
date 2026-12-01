@@ -1,0 +1,138 @@
+[
+  {
+    "user": {
+      "screenName": "mervenoyann",
+      "name": "merve",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/2097392151068090368/BONVOT2t_normal.jpg",
+      "description": "open-sourceress at @huggingface 🧙🏻‍♀️ DM me for any feedback about HF and https://t.co/qxrrDPEel7",
+      "followersCount": 95298,
+      "friendsCount": 5562,
+      "location": "Paris"
+    },
+    "images": [],
+    "videos": [
+      "https://video.twimg.com/amplify_video/2127727664068726784/vid/avc1/1920x1080/rPBacPKuvJAkogzt.mp4?tag=29"
+    ],
+    "tweetUrl": "https://x.com/mervenoyann/status/2127728038053839121",
+    "fullText": "get the best speed-up out of speculative decoding ⚡️\n\n$ uv pip install specbench-cli\n\nlearn more here (or ask your agent!) https://t.co/1uqjmq0qms https://t.co/Y8xo9tZDd9",
+    "createdAt": "Tue Dec 01 11:34:30 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "aigclink",
+      "name": "AIGCLINK",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1729450995850027008/gllXr6bh_normal.jpg",
+      "description": "致力于让每个想拥抱AI的人都能找到适合自己的AI产品，助力企业定制AIGC应用",
+      "followersCount": 38321,
+      "friendsCount": 2074,
+      "location": ""
+    },
+    "images": [],
+    "videos": [
+      "https://video.twimg.com/amplify_video/2127688930632105984/vid/avc1/1920x1080/cz73QLj7Oyz2UZeL.mp4?tag=29"
+    ],
+    "tweetUrl": "https://x.com/aigclink/status/2127691419834056954",
+    "fullText": "百度刚刚开源的一个普通图片转SVG的多模态模型：Unlimited-SVG，可单卡本地把任意2K大图重绘为可编辑矢量图\n\nUI设计、前端、数据可视化、科技插图、教材插图、工程图纸重绘的朋友可以试试\n\n尤其是经常需要复刻参考图、修改没有源文件的设计稿，或者让Coding Agent基于图片进行二次开发的，能省去不少手工重绘工作\n\nUnlimited-SVG基于DeepSeek-OCR构建的，每个Token仅激活约0.5B\n\n能实时生成超过10000 Token的复杂SVG代码，最大输出Token配置达到30000\n\n一般复杂图片的完整SVG代码往往超过10000 Token，让通用旗舰大模型来做的话推理慢、成本高\n\n百度Unlimited-SVG从输入和输出两端解决这个问题\n\n输入端，用DeepEncoder把一张2048×2048的高清图片压缩至1024个视觉Token，同时保留小文字、细线条和精确的空间坐标信息\n\n输出端，采用MoE架构，每个Token仅激活约0.5B参数，降低长序列SVG代码生成的计算开销，使其在超过10000 token的超长生成中依然能保持实时输出速度\n\n#UnlimitedSVG #图像矢量化模型  #AI图形重建",
+    "createdAt": "Tue Dec 01 09:08:59 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "ceobillionaire",
+      "name": "Vincent Boucher · AGI.eth → ASI.eth",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1780344532795641856/a0hP6TR__normal.jpg",
+      "description": "President, @Quebec_AI & @Montreal_AI. AGI.eth → ASI.eth. Sovereign Intelligence. Institutional Command. Govern capability before capability governs.",
+      "followersCount": 148460,
+      "friendsCount": 5574,
+      "location": "Montréal · Québec"
+    },
+    "images": [],
+    "videos": [],
+    "tweetUrl": "https://x.com/ceobillionaire/status/2127689887709081771",
+    "fullText": "GM 🤩✨",
+    "createdAt": "Tue Dec 01 09:02:54 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "giffmana",
+      "name": "Lucas Beyer (bl16)",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/378800000845687873/37bba4f807fe3a2c644a252f8191338d_normal.jpeg",
+      "description": "Researcher (now: Meta. ex:  OpenAI, DeepMind, Brain, RWTH Aachen), Gamer, Hacker, Belgian. Anon feedback: https://t.co/xe2XUqkKit\n✗DMs → email",
+      "followersCount": 160703,
+      "friendsCount": 677,
+      "location": "Zürich, Suisse"
+    },
+    "images": [],
+    "videos": [],
+    "tweetUrl": "https://x.com/giffmana/status/2127671598027354224",
+    "fullText": "What the hell are they putting in the tap water in Berkeley?",
+    "createdAt": "Tue Dec 01 07:50:13 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "mert_gulsun",
+      "name": "Mert Gulsun",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/2050072827014082560/hhqnbH41_normal.jpg",
+      "description": "MTS @ArtificialAnlys // RL Residency @PrimeIntellect & Tinker Grant @thinkymachines // Skipping class @UCBerkeley",
+      "followersCount": 4792,
+      "friendsCount": 2586,
+      "location": "San Francisco, CA"
+    },
+    "images": [],
+    "videos": [],
+    "tweetUrl": "https://x.com/mert_gulsun/status/2127652102377980339",
+    "fullText": "\"I’m in Istanbul, and it’s funny to walk around in the streets and realize nobody knows what’s about to happen.\"\n\nhttps://t.co/2hug14vLVU\n\np.s.: so jealous that you're in my hometown @realGeorgeHotz hit me up for the best food spots! (or some rsi math / or both)",
+    "createdAt": "Tue Dec 01 06:32:45 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "Suhail",
+      "name": "Suhail",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1898611158330077184/oCfpUSm-_normal.jpg",
+      "description": "Founder @particle_api, Past: Founder @mixpanel\nPizzatarian, engineer, music maker",
+      "followersCount": 457841,
+      "friendsCount": 733,
+      "location": "Inference:"
+    },
+    "images": [],
+    "videos": [],
+    "tweetUrl": "https://x.com/Suhail/status/2127645060137464301",
+    "fullText": "Impressed with Neon. Now my default.",
+    "createdAt": "Tue Dec 01 06:04:46 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "KirkDBorne",
+      "name": "Kirk Borne",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1112733580948635648/s-8d1avb_normal.jpg",
+      "description": "Founder of @LeadershipData. Global Speaker. Leading Social & B2B Influencer of Data Science, AI, ML.  PhD Astrophysics @Caltech. AAS Legacy Fellow (@AAS_Office)",
+      "followersCount": 497418,
+      "friendsCount": 3379,
+      "location": "Maryland, USA"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYbdVU7XEAA-MGH.jpg"
+    ],
+    "videos": [],
+    "tweetUrl": "https://x.com/KirkDBorne/status/2127631235690406280",
+    "fullText": "#Sedecordle Daily #1752 20/21 🔥20-day streak\n0️⃣6️⃣⬛0️⃣5️⃣\n0️⃣7️⃣⬛0️⃣8️⃣\n0️⃣9️⃣⬛1️⃣0️⃣\n1️⃣1️⃣⬛1️⃣2️⃣\n1️⃣3️⃣⬛1️⃣4️⃣\n1️⃣5️⃣⬛1️⃣6️⃣\n1️⃣7️⃣⬛1️⃣8️⃣\n1️⃣9️⃣⬛2️⃣0️⃣\nhttps://t.co/1gTLFg7Qc5 https://t.co/ciFSvYdVPy",
+    "createdAt": "Tue Dec 01 05:09:50 +0000 2026"
+  },
+  {
+    "user": {
+      "screenName": "Kling_ai",
+      "name": "Kling AI",
+      "profileImageUrl": "https://pbs.twimg.com/profile_images/1905183334021697536/8agjzVoq_normal.jpg",
+      "description": "Join KLING AI Community💫\nDiscord:https://t.co/kUVSFwBlEu \nTikTok:https://t.co/J7oMx5kPxn \nIG:https://t.co/DDAKgGvLqh",
+      "followersCount": 139869,
+      "friendsCount": 553,
+      "location": ""
+    },
+    "images": [],
+    "videos": [
+      "https://video.twimg.com/amplify_video/2127614191833944064/vid/avc1/3840x2160/uOogml1RTmvzMKaq.mp4?tag=29"
+    ],
+    "tweetUrl": "https://x.com/Kling_ai/status/2127617576809161051",
+    "fullText": "Ready for a Florida trip with a twist?\n\nDiscover an alternate take on the Sunshine State, brought to life with Kling 4.0 in 4K and 10-bit HDR. ✨ https://t.co/Nd7J4EJrxu",
+    "createdAt": "Tue Dec 01 04:15:34 +0000 2026"
+  }
+]
